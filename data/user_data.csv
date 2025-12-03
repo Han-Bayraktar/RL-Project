@@ -1,0 +1,51 @@
+id,yas_araligi,cinsiyet,ilgi_alanlari,butce,cihaz,platform,ilk_filtre,indirim_duyarliligi,yenilikcilik,risk_toleransi,etkilenme_kaynagi,reklam_tepkisi,odul_tipi,gecikmis_odul,durtusellik,aktif_saat,icerik_tipi
+1,18-24,Erkek,Teknoloji;Oyun;Spor,Dusuk,Mobil,YouTube,En Dusuk Fiyat,Evet,Yuksek,Orta,Fiyat/Performans,Hemen Gecerim,Oyun/Dizi,Hayir,Evet,Gece,Kisa/Basit
+2,18-24,Erkek,Oyun;Teknoloji,Dusuk,PC,Discord/Twitch,En Dusuk Fiyat,Evet,Yuksek,Yuksek,Influencer,Ilgimi Cekerse,Oyun/Dizi,Hayir,Evet,Gece,Kisa/Basit
+3,25-34,Erkek,Teknoloji;Finans;Otomotiv,Yuksek,Mobil,Twitter,En Yeni,Hayir,Yuksek,Orta,Teknik Ozellikler,Asla Tiklamam,Satin Almak,Evet,Hayir,Aksam,Uzun/Karmasik
+4,18-24,Kadin,Moda;Kozmetik;Seyahat,Orta,Mobil,Instagram,En Cok Satanlar,Evet,Orta,Dusuk,Influencer,Ilgimi Cekerse,Satin Almak,Hayir,Evet,Aksam,Kisa/Basit
+5,35-44,Kadin,Ev/Dekorasyon;Yemek;Moda,Orta,Tablet,Instagram,En Yuksek Puan,Evet,Dusuk,Dusuk,Kullanici Yorumlari,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Gunduz,Kisa/Basit
+6,25-34,Erkek,Spor;Seyahat;Oyun,Orta,Mobil,Instagram,Fiyat/Perf,Hayir,Orta,Orta,Teknik Ozellikler,Hemen Gecerim,Sosyallesmek,Evet,Hayir,Aksam,Kisa/Basit
+7,18-24,Erkek,Oyun;Kitap;Teknoloji,Dusuk,PC,YouTube,En Dusuk Fiyat,Evet,Yuksek,Orta,Fiyat/Performans,Asla Tiklamam,Oyun/Dizi,Evet,Hayir,Gece,Uzun/Karmasik
+8,45-54,Erkek,Finans;Haber;Otomotiv,Yuksek,Mobil,Facebook,Marka,Hayir,Dusuk,Dusuk,Teknik Ozellikler,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Sabah,Uzun/Karmasik
+9,25-34,Kadin,Moda;Teknoloji;Seyahat,Yuksek,Mobil,Instagram,En Yeni,Hayir,Yuksek,Yuksek,Influencer,Ilgimi Cekerse,Satin Almak,Hayir,Evet,Aksam,Kisa/Basit
+10,18-24,Kadin,Kitap;Sanat;Moda,Dusuk,Mobil,Pinterest,En Dusuk Fiyat,Evet,Orta,Orta,Kullanici Yorumlari,Hemen Gecerim,Sosyallesmek,Evet,Hayir,Gece,Uzun/Karmasik
+11,35-44,Erkek,Teknoloji;Ev/Dekorasyon,Yuksek,Tablet,YouTube,En Yuksek Puan,Hayir,Orta,Dusuk,Teknik Ozellikler,Hemen Gecerim,Satin Almak,Evet,Hayir,Aksam,Uzun/Karmasik
+12,18-24,Erkek,Oyun;Spor,Dusuk,Mobil,TikTok,En Dusuk Fiyat,Evet,Yuksek,Yuksek,Influencer,Ilgimi Cekerse,Oyun/Dizi,Hayir,Evet,Gece,Kisa/Basit
+13,25-34,Kadin,Kozmetik;Moda;Spor,Orta,Mobil,Instagram,En Cok Satanlar,Evet,Yuksek,Orta,Influencer,Ilgimi Cekerse,Satin Almak,Hayir,Evet,Aksam,Kisa/Basit
+14,25-34,Erkek,Yazilim;Teknoloji;Oyun,Yuksek,PC,Twitter,Teknik Ozellik,Hayir,Yuksek,Orta,Teknik Ozellikler,Asla Tiklamam,Oyun/Dizi,Evet,Hayir,Gece,Uzun/Karmasik
+15,45-54,Kadin,Ev/Dekorasyon;Yemek,Orta,Mobil,Facebook,En Yuksek Puan,Evet,Dusuk,Dusuk,Kullanici Yorumlari,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Gunduz,Kisa/Basit
+16,18-24,Erkek,Otomotiv;Oyun,Dusuk,Mobil,Instagram,En Dusuk Fiyat,Evet,Yuksek,Yuksek,Gorsel/Duygu,Hemen Gecerim,Sosyallesmek,Hayir,Evet,Gece,Kisa/Basit
+17,35-44,Erkek,Finans;Seyahat,Yuksek,Mobil,LinkedIn,Kalite,Hayir,Orta,Dusuk,Kullanici Yorumlari,Asla Tiklamam,Satin Almak,Evet,Hayir,Sabah,Uzun/Karmasik
+18,25-34,Kadin,Teknoloji;Oyun;Sanat,Orta,PC,YouTube,Fiyat/Perf,Hayir,Yuksek,Orta,Teknik Ozellikler,Ilgimi Cekerse,Oyun/Dizi,Evet,Hayir,Aksam,Uzun/Karmasik
+19,18-24,Kadin,Moda;Kozmetik,Dusuk,Mobil,TikTok,En Dusuk Fiyat,Evet,Yuksek,Yuksek,Influencer,Ilgimi Cekerse,Satin Almak,Hayir,Evet,Gece,Kisa/Basit
+20,55+,Erkek,Haber;Spor,Orta,TV/Tablet,Facebook,En Dusuk Fiyat,Evet,Dusuk,Dusuk,Fiyat/Performans,Ilgimi Cekerse,Sosyallesmek,Evet,Hayir,Sabah,Kisa/Basit
+21,25-34,Erkek,Teknoloji;Seyahat,Yuksek,Mobil,Instagram,En Yeni,Hayir,Yuksek,Orta,Gorsel/Duygu,Hemen Gecerim,Sosyallesmek,Hayir,Evet,Aksam,Kisa/Basit
+22,35-44,Kadin,Anne/Bebek;Ev/Dekorasyon,Orta,Mobil,Instagram,En Yuksek Puan,Evet,Orta,Dusuk,Kullanici Yorumlari,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Gunduz,Kisa/Basit
+23,18-24,Erkek,Oyun;Muzik,Dusuk,PC,Spotify/Youtube,En Dusuk Fiyat,Evet,Yuksek,Orta,Arkadas Onerisi,Hemen Gecerim,Oyun/Dizi,Hayir,Evet,Gece,Kisa/Basit
+24,25-34,Kadin,Spor;Saglik;Moda,Yuksek,Mobil,Instagram,Kalite,Hayir,Orta,Dusuk,Kullanici Yorumlari,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Sabah,Uzun/Karmasik
+25,45-54,Erkek,Otomotiv;Teknoloji,Yuksek,Mobil,YouTube,Teknik Ozellik,Hayir,Orta,Orta,Teknik Ozellikler,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Aksam,Uzun/Karmasik
+26,18-24,Kadin,Seyahat;Kitap;Sanat,Orta,Mobil,Pinterest,Fiyat/Perf,Hayir,Yuksek,Orta,Gorsel/Duygu,Hemen Gecerim,Sosyallesmek,Evet,Hayir,Gece,Uzun/Karmasik
+27,35-44,Erkek,Oyun;Teknoloji;Sinema,Orta,PC,YouTube,Fiyat/Perf,Evet,Orta,Orta,Teknik Ozellikler,Asla Tiklamam,Oyun/Dizi,Evet,Hayir,Aksam,Uzun/Karmasik
+28,25-34,Kadin,Moda;Dekorasyon,Dusuk,Mobil,TikTok,En Dusuk Fiyat,Evet,Yuksek,Yuksek,Influencer,Ilgimi Cekerse,Satin Almak,Hayir,Evet,Gece,Kisa/Basit
+29,55+,Kadin,Yemek;Saglik,Orta,Tablet,Facebook,En Cok Satanlar,Evet,Dusuk,Dusuk,Arkadas Onerisi,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Gunduz,Kisa/Basit
+30,18-24,Erkek,Spor;Oyun,Dusuk,Mobil,Instagram,En Dusuk Fiyat,Evet,Yuksek,Yuksek,Influencer,Hemen Gecerim,Oyun/Dizi,Hayir,Evet,Gece,Kisa/Basit
+31,25-34,Erkek,Finans;Teknoloji,Yuksek,PC,Twitter,En Yeni,Hayir,Yuksek,Orta,Teknik Ozellikler,Asla Tiklamam,Satin Almak,Evet,Hayir,Sabah,Uzun/Karmasik
+32,35-44,Kadin,Kozmetik;Seyahat;Moda,Yuksek,Mobil,Instagram,Marka,Hayir,Orta,Dusuk,Kullanici Yorumlari,Ilgimi Cekerse,Sosyallesmek,Evet,Hayir,Aksam,Kisa/Basit
+33,18-24,Kadin,Oyun;Teknoloji;Sanat,Orta,PC,Discord,Fiyat/Perf,Evet,Yuksek,Orta,Kullanici Yorumlari,Asla Tiklamam,Oyun/Dizi,Evet,Hayir,Gece,Uzun/Karmasik
+34,45-54,Erkek,Ev/Dekorasyon;Bahce,Orta,Mobil,Facebook,En Dusuk Fiyat,Evet,Dusuk,Dusuk,Fiyat/Performans,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Haftasonu,Kisa/Basit
+35,25-34,Erkek,Otomotiv;Spor,Orta,Mobil,Instagram,En Cok Satanlar,Evet,Orta,Orta,Arkadas Onerisi,Hemen Gecerim,Sosyallesmek,Hayir,Evet,Aksam,Kisa/Basit
+36,18-24,Kadin,Moda;Muzik,Dusuk,Mobil,TikTok,En Dusuk Fiyat,Evet,Yuksek,Yuksek,Gorsel/Duygu,Ilgimi Cekerse,Satin Almak,Hayir,Evet,Gece,Kisa/Basit
+37,35-44,Erkek,Teknoloji;Finans,Yuksek,PC,LinkedIn,Teknik Ozellik,Hayir,Orta,Dusuk,Teknik Ozellikler,Asla Tiklamam,Satin Almak,Evet,Hayir,Sabah,Uzun/Karmasik
+38,25-34,Kadin,Kitap;Sinema;Seyahat,Orta,Tablet,Instagram,En Yuksek Puan,Hayir,Yuksek,Orta,Kullanici Yorumlari,Hemen Gecerim,Oyun/Dizi,Evet,Hayir,Aksam,Uzun/Karmasik
+39,55+,Erkek,Haber;Siyaset,Dusuk,TV,Facebook,En Dusuk Fiyat,Evet,Dusuk,Dusuk,Fiyat/Performans,Ilgimi Cekerse,TV Izlemek,Evet,Hayir,Sabah,Kisa/Basit
+40,18-24,Erkek,Oyun;Teknoloji,Orta,PC,Twitch,En Yeni,Hayir,Yuksek,Yuksek,Influencer,Asla Tiklamam,Oyun/Dizi,Hayir,Evet,Gece,Kisa/Basit
+41,25-34,Kadin,Saglik;Spor;Yemek,Yuksek,Mobil,Instagram,Kalite,Hayir,Orta,Dusuk,Uzman Onerisi,Ilgimi Cekerse,Sosyallesmek,Evet,Hayir,Sabah,Uzun/Karmasik
+42,35-44,Erkek,Otomotiv;Teknoloji,Orta,Mobil,YouTube,Fiyat/Perf,Evet,Orta,Orta,Teknik Ozellikler,Hemen Gecerim,Satin Almak,Hayir,Evet,Aksam,Uzun/Karmasik
+43,18-24,Kadin,Sanat;Moda;Kitap,Dusuk,Mobil,Pinterest,En Dusuk Fiyat,Evet,Yuksek,Orta,Gorsel/Duygu,Ilgimi Cekerse,Satin Almak,Evet,Hayir,Gece,Uzun/Karmasik
+44,45-54,Kadin,Ev/Dekorasyon;Moda,Yuksek,Tablet,Instagram,Marka,Hayir,Dusuk,Dusuk,Kullanici Yorumlari,Ilgimi Cekerse,Satin Almak,Hayir,Evet,Gunduz,Kisa/Basit
+45,25-34,Erkek,Oyun;Spor;Muzik,Orta,Mobil,Spotify,Fiyat/Perf,Evet,Yuksek,Orta,Arkadas Onerisi,Hemen Gecerim,Sosyallesmek,Hayir,Evet,Gece,Kisa/Basit
+46,18-24,Erkek,Teknoloji;Yazilim,Dusuk,PC,Reddit,Teknik Ozellik,Hayir,Yuksek,Yuksek,Teknik Ozellikler,Asla Tiklamam,Oyun/Dizi,Evet,Hayir,Gece,Uzun/Karmasik
+47,35-44,Kadin,Seyahat;Yemek,Yuksek,Mobil,Instagram,En Yeni,Hayir,Orta,Orta,Gorsel/Duygu,Ilgimi Cekerse,Sosyallesmek,Hayir,Evet,Aksam,Kisa/Basit
+48,25-34,Erkek,Finans;Spor,Orta,Mobil,Twitter,En Cok Satanlar,Evet,Orta,Dusuk,Analiz/Veri,Hemen Gecerim,Satin Almak,Evet,Hayir,Sabah,Uzun/Karmasik
+49,18-24,Kadin,Moda;Kozmetik,Dusuk,Mobil,TikTok,En Dusuk Fiyat,Evet,Yuksek,Yuksek,Influencer,Ilgimi Cekerse,Satin Almak,Hayir,Evet,Gece,Kisa/Basit
+50,45-54,Erkek,Haber;Teknoloji,Orta,PC,Facebook,Fiyat/Perf,Evet,Dusuk,Dusuk,Fiyat/Performans,Ilgimi Cekerse,TV Izlemek,Evet,Hayir,Aksam,Kisa/Basit

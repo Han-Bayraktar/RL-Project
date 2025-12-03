@@ -1,0 +1,8 @@
+numpy
+pandas
+gymnasium
+matplotlib
+seaborn
+scikit-learn
+jupyter
+python-docx
