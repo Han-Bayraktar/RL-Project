@@ -124,11 +124,21 @@ class AdRecommendationEnv(gym.Env):
         
         # --- 3. Tag Updates & History ---
         search_term = self._simulate_search_term()
+        new_tag = None
         if search_term:
             self._log_history(self.current_user_id, search_term, 'Search')
             new_tag = self.tag_manager.process_interaction(self.current_user_id, search_term)
             if new_tag and new_tag not in self.current_user_tags:
                  self.current_user_tags.append(new_tag)
+                 
+        # Apply Decay Logic (verify tags are still valid based on history)
+        # Only checking periodically (e.g., 10% chance) to avoid heavy DB load every step
+        removed_tags = []
+        if np.random.random() < 0.10: 
+            removed_tags = self.tag_manager.apply_decay(self.current_user_id)
+            if removed_tags:
+                # Refresh tags after decay
+                self.current_user_tags = self.tag_manager.get_user_tags(self.current_user_id)
 
         if clicked:
              self._log_history(self.current_user_id, f"Clicked Ad: {ad_type}", 'Click')
@@ -160,7 +170,9 @@ class AdRecommendationEnv(gym.Env):
             'clicked': clicked, 
             'ad_type': ad_type, 
             'consecutive': self.consecutive_count,
-            'reward': reward
+            'reward': reward,
+            'new_tag': new_tag if (new_tag and new_tag not in self.current_user_tags[:-1 if new_tag else 0]) else None, # Simplified check
+            'removed_tags': removed_tags
         }
         
         return self._get_observation(), reward, terminated, truncated, info
