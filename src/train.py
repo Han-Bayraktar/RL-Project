@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 from src.environment import AdRecommendationEnv
 from src.agent import QLearningAgent
 
-def train(n_episodes=10000):
+def train(n_episodes=20000):
     env = AdRecommendationEnv()
     agent = QLearningAgent(n_actions=env.action_space.n)
     
@@ -23,6 +23,13 @@ def train(n_episodes=10000):
         agent.learn(state, action, reward, next_state)
         
         rewards.append(reward)
+        
+        # User request: Drop epsilon to 1/10th at episode 10000
+        if episode == 10000:
+            agent.epsilon /= 10
+            # Also lower the min so it doesn't get stuck if we were already at min
+            agent.epsilon_min /= 10
+            print(f"*** Episode {episode}: Epsilon aggressively dropped to {agent.epsilon} ***")
         
         if (episode + 1) % window_size == 0:
             avg_reward = np.mean(rewards[-window_size:])
