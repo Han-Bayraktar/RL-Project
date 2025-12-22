@@ -4,15 +4,12 @@ import threading
 import json
 import time
 from src.db_manager import DBManager
-# We will import the modified train function later
-# from src.train import train_generator 
 
 app = Flask(__name__)
 log_queue = queue.Queue()
 sim_running = False
 
 def log_wrapper(msg_type, data):
-    """Formats message for SSE"""
     return f"data: {json.dumps({'type': msg_type, 'payload': data})}\n\n"
 
 @app.route('/')
@@ -28,7 +25,6 @@ def get_table_data(table):
     
     cursor = conn.cursor()
     try:
-        # Limit rows for performance
         if table == 'Users':
             cursor.execute("SELECT TOP 100 * FROM Users")
         elif table == 'Reklamlar':
@@ -50,11 +46,9 @@ def run_simulation_thread():
     global sim_running
     sim_running = True
     
-    # Import here to avoid circular dependency issues if any
     from src.train import train_generator
     
     try:
-        # Run the generator
         for log_data in train_generator(n_episodes=20000):
             if not sim_running: break
             log_queue.put(log_data)
@@ -70,7 +64,6 @@ def run_simulation():
     if sim_running:
         return jsonify({'status': 'already_running'})
     
-    # Start thread
     thread = threading.Thread(target=run_simulation_thread)
     thread.daemon = True
     thread.start()
@@ -87,11 +80,9 @@ def stream():
     def event_stream():
         while True:
             try:
-                # Wait for new log
                 message = log_queue.get(timeout=1)
                 yield f"data: {json.dumps(message)}\n\n"
             except queue.Empty:
-                # Send heartbeat to keep connection alive
                 yield f": heartbeat\n\n"
     return Response(event_stream(), mimetype="text/event-stream")
 

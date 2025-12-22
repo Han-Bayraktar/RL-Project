@@ -20,7 +20,6 @@ class QLearningAgent:
         return self.q_table[state_key]
 
     def choose_action(self, state):
-        # Fallback to Epsilon-Greedy if needed, but Softmax is preferred now for stability
         if np.random.random() < self.epsilon:
             return np.random.randint(self.n_actions)
         else:
@@ -30,11 +29,8 @@ class QLearningAgent:
             return np.random.choice(actions_with_max_q)
 
     def choose_action_softmax(self, state, temperature=1.0):
-        # Boltzmann Exploration
-        # Higher temperature = more random, Lower = more greedy
         q_values = self.get_q_values(state)
         
-        # Numerical stability (subtract max)
         exp_q = np.exp((q_values - np.max(q_values)) / temperature)
         probabilities = exp_q / np.sum(exp_q)
         
@@ -53,11 +49,8 @@ class QLearningAgent:
         new_q = current_q + self.lr * (reward + self.gamma * max_next_q - current_q)
         self.q_table[state_key][action] = new_q
         
-        # Decay Epsilon (if using epsilon-greedy)
         if self.epsilon > self.epsilon_min:
             self.epsilon *= self.epsilon_decay
             
-        # Decay Learning Rate
         if self.lr > self.min_lr:
             self.lr *= self.lr_decay
-
